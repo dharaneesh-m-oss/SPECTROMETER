@@ -1,0 +1,567 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title "S15R with Adjustable Offset"
+Date "2025-11-17"
+Rev "1A"
+Comp "ShanMukha Innovations"
+Comment1 "Verified By:"
+Comment2 "Draft By: Fahad Shihab"
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Regulator_SwitchedCapacitor:ICL7660 U1
+U 1 1 6915C656
+P 3550 4400
+F 0 "U1" H 3550 4967 50  0000 C CNN
+F 1 "ICL7660" H 3550 4876 50  0000 C CNN
+F 2 "Package_DIP:DIP-8_W7.62mm" H 3650 4300 50  0001 C CNN
+F 3 "http://datasheets.maximintegrated.com/en/ds/ICL7660-MAX1044.pdf" H 3650 4300 50  0001 C CNN
+	1    3550 4400
+	1    0    0    -1  
+$EndComp
+$Comp
+L Amplifier_Operational:MCP6002-xP U2
+U 1 1 6915CF1F
+P 4850 2150
+F 0 "U2" H 4850 2517 50  0000 C CNN
+F 1 "MCP6002-xP" H 4850 2426 50  0000 C CNN
+F 2 "Package_DIP:DIP-8_W7.62mm" H 4850 2150 50  0001 C CNN
+F 3 "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf" H 4850 2150 50  0001 C CNN
+	1    4850 2150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R_POT_TRIM RV3
+U 1 1 6916F11E
+P 6850 1700
+F 0 "RV3" H 6780 1746 50  0000 R CNN
+F 1 "2K" H 6780 1655 50  0000 R CNN
+F 2 "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical" H 6850 1700 50  0001 C CNN
+F 3 "~" H 6850 1700 50  0001 C CNN
+	1    6850 1700
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R_POT_TRIM RV2
+U 1 1 6916FA6E
+P 5750 2700
+F 0 "RV2" H 5680 2746 50  0000 R CNN
+F 1 "1K" H 5680 2655 50  0000 R CNN
+F 2 "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical" H 5750 2700 50  0001 C CNN
+F 3 "~" H 5750 2700 50  0001 C CNN
+	1    5750 2700
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Amplifier_Operational:MCP6002-xP U2
+U 2 1 69163BAD
+P 6200 2250
+F 0 "U2" H 6200 1883 50  0000 C CNN
+F 1 "MCP6002-xP" H 6200 1974 50  0000 C CNN
+F 2 "Package_DIP:DIP-8_W7.62mm" H 6200 2250 50  0001 C CNN
+F 3 "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf" H 6200 2250 50  0001 C CNN
+	2    6200 2250
+	1    0    0    1   
+$EndComp
+Wire Wire Line
+	5750 2550 5750 2350
+Wire Wire Line
+	5750 2350 5900 2350
+Wire Wire Line
+	5100 2700 5600 2700
+$Comp
+L power:GND #PWR07
+U 1 1 6916FBCA
+P 6250 2900
+F 0 "#PWR07" H 6250 2650 50  0001 C CNN
+F 1 "GND" H 6255 2727 50  0000 C CNN
+F 2 "" H 6250 2900 50  0001 C CNN
+F 3 "" H 6250 2900 50  0001 C CNN
+	1    6250 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6250 2900 6250 2700
+Wire Wire Line
+	6250 2700 5900 2700
+Wire Wire Line
+	5650 2150 5750 2150
+Wire Wire Line
+	5350 2150 5250 2150
+Wire Wire Line
+	6700 1700 5750 1700
+Wire Wire Line
+	5750 1700 5750 2150
+Connection ~ 5750 2150
+Wire Wire Line
+	5750 2150 5900 2150
+Wire Wire Line
+	6500 2250 6850 2250
+Wire Wire Line
+	6850 2250 6850 1850
+$Comp
+L power:+3.3V #PWR06
+U 1 1 69174F72
+P 5100 2700
+F 0 "#PWR06" H 5100 2550 50  0001 C CNN
+F 1 "+3.3V" V 5115 2828 50  0000 L CNN
+F 2 "" H 5100 2700 50  0001 C CNN
+F 3 "" H 5100 2700 50  0001 C CNN
+	1    5100 2700
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C3
+U 1 1 691780FA
+P 4500 4100
+F 0 "C3" V 4248 4100 50  0000 C CNN
+F 1 "10uF" V 4339 4100 50  0000 C CNN
+F 2 "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm" H 4538 3950 50  0001 C CNN
+F 3 "~" H 4500 4100 50  0001 C CNN
+	1    4500 4100
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR05
+U 1 1 69179017
+P 4850 4100
+F 0 "#PWR05" H 4850 3850 50  0001 C CNN
+F 1 "GND" H 4855 3927 50  0000 C CNN
+F 2 "" H 4850 4100 50  0001 C CNN
+F 3 "" H 4850 4100 50  0001 C CNN
+	1    4850 4100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4650 4100 4850 4100
+$Comp
+L Device:C C1
+U 1 1 69179C81
+P 2700 4600
+F 0 "C1" H 2585 4554 50  0000 R CNN
+F 1 "100pF" H 2585 4645 50  0000 R CNN
+F 2 "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm" H 2738 4450 50  0001 C CNN
+F 3 "~" H 2700 4600 50  0001 C CNN
+	1    2700 4600
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	3150 4400 2700 4400
+Wire Wire Line
+	2700 4400 2700 4450
+$Comp
+L power:GND #PWR01
+U 1 1 6917B4A2
+P 2700 4800
+F 0 "#PWR01" H 2700 4550 50  0001 C CNN
+F 1 "GND" H 2705 4627 50  0000 C CNN
+F 2 "" H 2700 4800 50  0001 C CNN
+F 3 "" H 2700 4800 50  0001 C CNN
+	1    2700 4800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2700 4750 2700 4800
+Wire Wire Line
+	3150 4600 3100 4600
+Wire Wire Line
+	3100 4600 3100 4800
+Wire Wire Line
+	3100 4800 2700 4800
+Connection ~ 2700 4800
+$Comp
+L power:GND #PWR04
+U 1 1 6917C9B7
+P 3550 5000
+F 0 "#PWR04" H 3550 4750 50  0001 C CNN
+F 1 "GND" H 3555 4827 50  0000 C CNN
+F 2 "" H 3550 5000 50  0001 C CNN
+F 3 "" H 3550 5000 50  0001 C CNN
+	1    3550 5000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3550 4900 3550 5000
+$Comp
+L Device:C C2
+U 1 1 6917D2E7
+P 4300 4500
+F 0 "C2" H 4185 4454 50  0000 R CNN
+F 1 "10uF" H 4185 4545 50  0000 R CNN
+F 2 "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm" H 4338 4350 50  0001 C CNN
+F 3 "~" H 4300 4500 50  0001 C CNN
+	1    4300 4500
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	4300 4650 4300 4700
+Wire Wire Line
+	4300 4700 3950 4700
+Wire Wire Line
+	4300 4350 4300 4300
+Wire Wire Line
+	4300 4300 3950 4300
+$Comp
+L power:+3.3V #PWR02
+U 1 1 6917E4A5
+P 2950 4000
+F 0 "#PWR02" H 2950 3850 50  0001 C CNN
+F 1 "+3.3V" H 2965 4173 50  0000 C CNN
+F 2 "" H 2950 4000 50  0001 C CNN
+F 3 "" H 2950 4000 50  0001 C CNN
+	1    2950 4000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3150 4100 2950 4100
+Wire Wire Line
+	2950 4100 2950 4000
+$Comp
+L power:+3.3V #PWR03
+U 1 1 6917FBC8
+P 3300 3250
+F 0 "#PWR03" H 3300 3100 50  0001 C CNN
+F 1 "+3.3V" H 3315 3423 50  0000 C CNN
+F 2 "" H 3300 3250 50  0001 C CNN
+F 3 "" H 3300 3250 50  0001 C CNN
+	1    3300 3250
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	3300 3250 3400 3250
+$Comp
+L Device:R_POT_TRIM RV1
+U 1 1 69185C81
+P 4400 3550
+F 0 "RV1" H 4330 3596 50  0000 R CNN
+F 1 "1K" H 4330 3505 50  0000 R CNN
+F 2 "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical" H 4400 3550 50  0001 C CNN
+F 3 "~" H 4400 3550 50  0001 C CNN
+	1    4400 3550
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Amplifier_Operational:MCP6002-xP U2
+U 3 1 69164D82
+P 3700 3150
+F 0 "U2" H 3658 3196 50  0000 L CNN
+F 1 "MCP6002-xP" H 3658 3105 50  0000 L CNN
+F 2 "Package_DIP:DIP-8_W7.62mm" H 3700 3150 50  0001 C CNN
+F 3 "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf" H 3700 3150 50  0001 C CNN
+	3    3700 3150
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	3950 4100 4100 4100
+Wire Wire Line
+	4550 3550 4850 3550
+Wire Wire Line
+	4850 3550 4850 4100
+Connection ~ 4850 4100
+Wire Wire Line
+	4250 3550 4100 3550
+Wire Wire Line
+	4100 3550 4100 4100
+Connection ~ 4100 4100
+Wire Wire Line
+	4100 4100 4350 4100
+Wire Wire Line
+	4400 3400 4400 3250
+Wire Wire Line
+	4400 3250 4000 3250
+$Comp
+L Device:C C4
+U 1 1 6919BF55
+P 4700 3250
+F 0 "C4" V 4448 3250 50  0000 C CNN
+F 1 "10uF" V 4539 3250 50  0000 C CNN
+F 2 "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm" H 4738 3100 50  0001 C CNN
+F 3 "~" H 4700 3250 50  0001 C CNN
+	1    4700 3250
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	4850 3250 4850 3550
+Connection ~ 4850 3550
+Wire Wire Line
+	4550 3250 4400 3250
+Connection ~ 4400 3250
+Wire Wire Line
+	4550 2250 4350 2250
+Wire Wire Line
+	4350 2250 4350 2500
+Wire Wire Line
+	4350 2500 5250 2500
+Wire Wire Line
+	5250 2500 5250 2150
+Connection ~ 5250 2150
+Wire Wire Line
+	5250 2150 5150 2150
+$Comp
+L Device:R R2
+U 1 1 69172B20
+P 5500 2150
+F 0 "R2" V 5293 2150 50  0000 C CNN
+F 1 "750R" V 5384 2150 50  0000 C CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal" V 5430 2150 50  0001 C CNN
+F 3 "~" H 5500 2150 50  0001 C CNN
+	1    5500 2150
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C5
+U 1 1 691A05DE
+P 7200 2450
+F 0 "C5" H 7085 2404 50  0000 R CNN
+F 1 "10pF" H 7085 2495 50  0000 R CNN
+F 2 "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm" H 7238 2300 50  0001 C CNN
+F 3 "~" H 7200 2450 50  0001 C CNN
+	1    7200 2450
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	6850 2250 7200 2250
+Wire Wire Line
+	7200 2250 7200 2300
+Connection ~ 6850 2250
+Text GLabel 7600 2250 2    50   Output ~ 0
+ADC_IN
+Wire Wire Line
+	7600 2250 7200 2250
+Connection ~ 7200 2250
+$Comp
+L power:GND #PWR08
+U 1 1 691A4346
+P 7200 2700
+F 0 "#PWR08" H 7200 2450 50  0001 C CNN
+F 1 "GND" H 7205 2527 50  0000 C CNN
+F 2 "" H 7200 2700 50  0001 C CNN
+F 3 "" H 7200 2700 50  0001 C CNN
+	1    7200 2700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7200 2700 7200 2600
+NoConn ~ 6850 1550
+$Comp
+L Teensy:Teensy4.0 U3
+U 1 1 691A6B2C
+P 8450 4600
+F 0 "U3" H 8450 6215 50  0000 C CNN
+F 1 "Teensy4.0" H 8450 6124 50  0000 C CNN
+F 2 "Teensy:Teensy40" H 8050 4800 50  0001 C CNN
+F 3 "" H 8050 4800 50  0001 C CNN
+	1    8450 4600
+	1    0    0    -1  
+$EndComp
+Text GLabel 6950 5250 0    50   Input ~ 0
+ADC_IN
+Wire Wire Line
+	6950 5250 7350 5250
+$Comp
+L power:GND #PWR011
+U 1 1 691ACD05
+P 6850 3350
+F 0 "#PWR011" H 6850 3100 50  0001 C CNN
+F 1 "GND" H 6855 3177 50  0000 C CNN
+F 2 "" H 6850 3350 50  0001 C CNN
+F 3 "" H 6850 3350 50  0001 C CNN
+	1    6850 3350
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR016
+U 1 1 691AD669
+P 10200 5800
+F 0 "#PWR016" H 10200 5550 50  0001 C CNN
+F 1 "GND" H 10205 5627 50  0000 C CNN
+F 2 "" H 10200 5800 50  0001 C CNN
+F 3 "" H 10200 5800 50  0001 C CNN
+	1    10200 5800
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR015
+U 1 1 691ADDC8
+P 10150 4050
+F 0 "#PWR015" H 10150 3800 50  0001 C CNN
+F 1 "GND" H 10155 3877 50  0000 C CNN
+F 2 "" H 10150 4050 50  0001 C CNN
+F 3 "" H 10150 4050 50  0001 C CNN
+	1    10150 4050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9550 3950 10150 3950
+Wire Wire Line
+	10150 3950 10150 4050
+Wire Wire Line
+	10200 5800 10200 5650
+Wire Wire Line
+	10200 5650 9550 5650
+Wire Wire Line
+	7350 3250 6850 3250
+Wire Wire Line
+	6850 3250 6850 3350
+$Comp
+L power:+3.3V #PWR014
+U 1 1 691C430D
+P 9750 5750
+F 0 "#PWR014" H 9750 5600 50  0001 C CNN
+F 1 "+3.3V" V 9765 5878 50  0000 L CNN
+F 2 "" H 9750 5750 50  0001 C CNN
+F 3 "" H 9750 5750 50  0001 C CNN
+	1    9750 5750
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	9550 5750 9650 5750
+$Comp
+L TCD1304:TCD_CONNECTOR_JST J1
+U 1 1 691AE01C
+P 1700 1950
+F 0 "J1" H 1792 1785 50  0000 C CNN
+F 1 "TCD_CONNECTOR_JST" H 1792 1876 50  0000 C CNN
+F 2 "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical" H 1700 1700 50  0001 C CNN
+F 3 "" H 1700 1700 50  0001 C CNN
+	1    1700 1950
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:CP C6
+U 1 1 691B2E24
+P 9650 6100
+F 0 "C6" H 9768 6146 50  0000 L CNN
+F 1 "1000uF" H 9768 6055 50  0000 L CNN
+F 2 "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm" H 9688 5950 50  0001 C CNN
+F 3 "~" H 9650 6100 50  0001 C CNN
+	1    9650 6100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9650 5950 9650 5750
+Connection ~ 9650 5750
+Wire Wire Line
+	9650 5750 9750 5750
+$Comp
+L power:GND #PWR013
+U 1 1 691B5074
+P 9650 6250
+F 0 "#PWR013" H 9650 6000 50  0001 C CNN
+F 1 "GND" H 9655 6077 50  0000 C CNN
+F 2 "" H 9650 6250 50  0001 C CNN
+F 3 "" H 9650 6250 50  0001 C CNN
+	1    9650 6250
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+3.3V #PWR010
+U 1 1 691B7558
+P 2250 2550
+F 0 "#PWR010" H 2250 2400 50  0001 C CNN
+F 1 "+3.3V" V 2265 2678 50  0000 L CNN
+F 2 "" H 2250 2550 50  0001 C CNN
+F 3 "" H 2250 2550 50  0001 C CNN
+	1    2250 2550
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1800 2550 2250 2550
+$Comp
+L power:GND #PWR09
+U 1 1 691B8F7D
+P 2000 2650
+F 0 "#PWR09" H 2000 2400 50  0001 C CNN
+F 1 "GND" H 2005 2477 50  0000 C CNN
+F 2 "" H 2000 2650 50  0001 C CNN
+F 3 "" H 2000 2650 50  0001 C CNN
+	1    2000 2650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1800 2450 2000 2450
+Wire Wire Line
+	2000 2450 2000 2650
+Text GLabel 2100 2250 2    50   Input ~ 0
+SH
+Wire Wire Line
+	1800 2250 2100 2250
+Text GLabel 2100 2150 2    50   Input ~ 0
+ICG
+Wire Wire Line
+	1800 2150 2100 2150
+Text GLabel 2100 2350 2    50   Input ~ 0
+MCLK
+Wire Wire Line
+	2100 2350 1800 2350
+Wire Wire Line
+	7350 3750 7200 3750
+Wire Wire Line
+	7200 3750 7200 3850
+Wire Wire Line
+	7200 3850 7350 3850
+Text GLabel 6950 3750 0    50   Output ~ 0
+MCLK
+Wire Wire Line
+	6950 3750 7200 3750
+Connection ~ 7200 3750
+Text GLabel 6950 3950 0    50   Output ~ 0
+ICG
+Wire Wire Line
+	7350 3950 6950 3950
+Text GLabel 6950 4050 0    50   Output ~ 0
+SH
+Wire Wire Line
+	7350 4050 6950 4050
+NoConn ~ 7350 3350
+NoConn ~ 7350 3450
+NoConn ~ 7350 3550
+NoConn ~ 7350 3650
+NoConn ~ 7350 4150
+NoConn ~ 7350 4250
+NoConn ~ 7350 4350
+NoConn ~ 7350 4450
+NoConn ~ 7350 4550
+NoConn ~ 7350 4650
+NoConn ~ 7350 4750
+NoConn ~ 7350 4950
+NoConn ~ 7350 5050
+NoConn ~ 7350 5150
+NoConn ~ 7350 5350
+NoConn ~ 7350 5450
+NoConn ~ 7350 5550
+NoConn ~ 7350 5650
+NoConn ~ 7350 5750
+NoConn ~ 7350 5850
+NoConn ~ 7350 5950
+NoConn ~ 9550 5950
+NoConn ~ 9550 5850
+NoConn ~ 9550 5550
+NoConn ~ 9550 5450
+NoConn ~ 9550 5150
+NoConn ~ 9550 5050
+NoConn ~ 9550 4950
+NoConn ~ 9550 4850
+NoConn ~ 9550 4750
+NoConn ~ 9550 4650
+NoConn ~ 9550 4550
+NoConn ~ 9550 4450
+NoConn ~ 9550 4350
+NoConn ~ 9550 4250
+NoConn ~ 9550 4150
+NoConn ~ 9550 4050
+NoConn ~ 9550 3850
+NoConn ~ 9550 3750
+NoConn ~ 9550 3650
+NoConn ~ 9550 3550
+NoConn ~ 9550 3450
+NoConn ~ 9550 3350
+NoConn ~ 9550 3250
+Wire Wire Line
+	1800 2050 4550 2050
+$EndSCHEMATC
